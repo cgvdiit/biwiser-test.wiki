@@ -5,3 +5,5 @@ Considerando las limitantes mencionadas y el tiempo de entrega, el trabajo se re
 1. Estudio general de Django.
 2. Desarrollo de la aplicación.
 Durante la etapa de desarrollo se continuó con el estudio, pero orientado a resolver problemas puntuales. En esta etapa, se conocieron una serie de elementos que podrían mejorar la aplicación pero solo se utilizaron si se podían implementar dentro del tiempo de entrega comprometido. 
+## Objetivos
+El principal objetivo de este trabajo es poder mostrar mis capacidades para adaptarme rápidamente a ambientes de trabajo poco conocidos, implementando técnicas de programación acordes al resultado esperado en un tiempo razonable.
