@@ -1,3 +1,4 @@
+# Postulación trabajo
 Este repositorio ha sido creado con el propósito de postular a una oferta laboral. Para participar de esta oferta laboral es necesario desarrollar una aplicación Django, incluyendo tests, control de versiones y documentación.
 ## Requerimiento de la aplicación
 The current process consist of a person (Ana) sending a text message via Whatsapp to all the chilean employees, the message contains today's menu with the different alternatives for lunch.
